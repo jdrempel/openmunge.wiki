@@ -30,7 +30,7 @@ The names of these keys/options here are the same as on the command-line but wit
 [planningmunge]
 ```
 
-An example `.mungerc` file can be viewed here: [example.mungerc](wiki/example.mungerc)
+An example `.mungerc` file can be viewed here: [example.mungerc](example.mungerc)
 
 ## Environment Variables
 Environment variables can be used to configure global settings only (for now). They are named in the following way: `MUNGE_<uppercase_option_name>`. For example, the option `swbf2_path` can be set in the environment by `MUNGE_SWBF2_PATH=/path/to/swbf2/GameData`.
