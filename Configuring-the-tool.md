@@ -9,7 +9,7 @@ These four layers are used in descending order. In other words, if an option is 
 **Note:** The default configuration file location is a file called `.mungerc` in your $HOME (Linux/macOS) or User dir (Windows). If you wish to specify a different location, set `MUNGE_CONFIG_FILE=<path_to_config>` in your environment before running the tool, or pass `--config-file <path_to_config>` on the command-line.
 
 ## .option Files
-These files reside alongside the unmunged input files that are to be munged. They behave exactly as they did for the original munge tools, which is as a list of directory/platform/file-specific tool options. These take precedence over all of the other layers of config.
+These files reside alongside the unmunged input files that are to be munged. They behave exactly as they did for the original munge tools, which is as a list of directory/platform/file-specific tool options. These take precedence over all of the other layers of config. _Note: As of 2023-10-09, this functionality has not yet been implemented._
 
 ## Command-line Arguments
 When calling a tool from the command line, provide these options in the usual way, i.e. `-o DIR` or `--output-dir DIR`. Use the `-h/--help` for a given tool to learn more about the available options and their purposes.
